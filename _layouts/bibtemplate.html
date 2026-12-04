@@ -8,7 +8,7 @@
 {% assign title_ending = title | slice: -1, 1 %}
 {% assign venue_ending = venue | slice: -1, 1 %}
 {% assign ccf_rating = site.data.ccf_2026.venues[entry.abbr] %}
-{% if venue contains 'Findings' or venue contains 'Workshop' %}
+{% if venue contains 'Workshop' %}
   {% assign ccf_rating = 'Not listed' %}
 {% endif %}
 
